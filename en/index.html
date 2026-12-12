@@ -45,7 +45,7 @@
 <li><a href="#reminders">Reminders and Notifications</a></li>
 <li><a href="#statistics">Usage Statistics (Optional)</a></li>
 <li><a href="#permissions">App Permissions</a></li>
-<li><a href="#backup">Android Backup</a></li>
+<li><a href="#backup">Backup</a></li>
 <li><a href="#deletion">Retention and Deletion</a></li>
 <li><a href="#security">Data Security</a></li>
 <li><a href="#rights">Your Rights</a></li>
@@ -99,12 +99,13 @@
 <p>We use Google Analytics for Firebase to understand which parts of Billbye are used and to improve the app. <strong>This is off by default</strong> and is turned on only if you choose "Yes, share". You are asked at the end of the first setup (or once on the Today screen if you installed the app earlier), and you can change your choice at any time with <strong>Settings &gt; Privacy &gt; Usage statistics</strong>. Saying no limits nothing.</p>
 <h3>What is sent if you allow it</h3>
 <ul>
-<li>Which screen was opened (Today, Items, Settings, Decision, the forms, Notification health, Your data and permissions)</li>
+<li>Which screen was opened (Today, Items, Vault, Settings, Decision, the forms, Notification health, Your data and permissions)</li>
 <li>When an item is added: subscription or installment, and whether it was picked from the list of services</li>
 <li>Your answer on the decision card: keep, cancel or later</li>
 <li>When you tap a reminder, the kind of reminder</li>
 <li>Your answer to the notification permission, and that the first setup was finished</li>
 <li>When you change the home currency, the new currency's code (for example EUR)</li>
+<li>When a backup is saved or restored, only that it happened and whether it was merged or written over; nothing from the backup file is sent</li>
 </ul>
 <h3>What Google Analytics adds by itself</h3>
 <p>A random app identifier for this phone, the app version, device model, Android version, language, session information and an approximate location (country, city) worked out from your IP address. According to Google, the IP address itself is not stored.</p>
@@ -128,7 +129,11 @@
 </ul>
 <p class="note"><strong>The internet permission is only for usage statistics.</strong> If you did not allow them, the app sends nothing. The advertising identifier (<code>AD_ID</code>) and ad measurement permissions that Google adds have been removed from the app. <strong>Settings &gt; Your data and permissions</strong> in the app shows this list as your phone grants it.</p>
 </div></section>
-<section id="backup"><h2><i>8</i>Android Backup</h2><div class="body">
+<section id="backup"><h2><i>8</i>Backup</h2><div class="body">
+<h3>Backup file</h3>
+<p>In <strong>Settings &gt; Backup</strong> you can save all your records to one file. You choose where it is saved (your phone, Google Drive or somewhere else) in your phone's own "Save as" window; Billbye asks for no storage permission for this and never sends the file anywhere itself. <strong>The file is not encrypted:</strong> amounts, service names and notes can be read in it, so keep it only in places you trust. To restore a backup, you pick the file on the same screen; the app reads only the file you pick.</p>
+<p>If you wish, Billbye can show a "make a backup" reminder once a month. This reminder is set up on your phone and sends no information anywhere.</p>
+<h3>Android backup</h3>
 <p>Billbye supports Android's automatic backup. If Google backup or device-to-device transfer is turned on, your Billbye records may be included in the Android system backup and restored when you move to a new phone.</p>
 <p>This backup is made by Android, not by the app, and is managed by Google through your Google account and device settings. SEU Studios cannot access these backups. You can turn backup off or manage it in your device's Android backup settings.</p>
 </div></section>
@@ -138,7 +143,7 @@
 <li><strong>Deleting one item:</strong> The <strong>Delete</strong> button on an item's page deletes it from your phone. For 5 seconds afterwards you can bring it back with <strong>Undo</strong>.</li>
 <li><strong>Deleting everything:</strong> On your phone, go to <strong>Settings &gt; Apps &gt; Billbye &gt; Storage &gt; Clear data</strong>.</li>
 <li><strong>Uninstalling the app</strong> also removes all Billbye data from the device.</li>
-<li>Android backups made earlier are managed separately, in the backup settings of your Google account.</li>
+<li>Android backups made earlier are managed separately, in the backup settings of your Google account. Backup files you saved are deleted by you, from wherever you put them.</li>
 <li><strong>Usage statistics:</strong> When you turn them off in Settings, sending stops and the random identifier is deleted from your phone. What was sent before is kept in Google Analytics for at most 2 months and then deleted.</li>
 </ul>
 </div></section>
