@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Billbye Privacy Policy | SEU Studios</title>
-<meta name="description" content="Billbye's privacy policy: no account, no internet permission, data on the device. Permissions, backup and deletion.">
+<meta name="description" content="Billbye's privacy policy: no account, what you type stays on the device, usage statistics only with your consent. Permissions, backup and deletion.">
 <meta name="theme-color" content="#F3EEE3" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1A1A18" media="(prefers-color-scheme: dark)">
 <link rel="alternate" hreflang="tr" href="https://madebyseu.github.io/billbye-privacy/">
@@ -24,17 +24,17 @@
 <div>
 <p class="tag">Android app</p>
 <h1>Privacy Policy</h1>
-<p class="lead">This policy explains what Billbye stores on your device, which permissions it uses and why, and how you can delete your data. The short answer: Billbye has no internet permission, so it cannot send us what you type into it.</p>
-<ul class="meta"><li><b>Last updated:</b> <time datetime="2026-12-09">December 9, 2026</time></li><li><b>App package:</b> com.seustudios.billbye</li></ul>
+<p class="lead">This policy explains what Billbye stores on your device, which permissions it uses and why, and how you can delete your data. The short answer: what you type into the app stays on your phone and is not sent to us. Usage statistics go to Google Analytics only if you allow it, and without amounts or names.</p>
+<ul class="meta"><li><b>Last updated:</b> <time datetime="2026-12-12">December 12, 2026</time></li><li><b>App package:</b> com.seustudios.billbye</li></ul>
 </div>
 <div class="stub" aria-hidden="true"><svg class="seal" viewBox="0 0 160 160"><g fill="none" stroke="currentColor"><circle cx="80" cy="80" r="74" stroke-width="5"/><circle cx="80" cy="80" r="64" stroke-width="1.6"/><path d="M46 50H114M46 111H114" stroke-width="1.6"/></g><text x="80" y="79">Stays on</text><text x="80" y="103">device</text></svg></div>
 </div>
 <ul class="cards" aria-label="In short">
 <li><b>No account</b>No sign-up, sign-in, email or phone number.</li>
-<li><b>No internet permission</b>The app cannot connect to the internet. It works offline.</li>
+<li><b>Statistics only with consent</b>Off by default. If you allow it, only usage counts are sent; no amounts or names.</li>
 <li><b>Data on the device</b>Your subscriptions and installments are stored on your phone.</li>
 <li><b>No bank details</b>No bank connection, card number or access to text messages.</li>
-<li><b>No ads, no tracking</b>No advertising, analytics or crash reporting software.</li>
+<li><b>No ads</b>No advertising, advertising identifier or crash reporting software.</li>
 <li><b>Local reminders</b>Your phone itself sets up and shows the notifications.</li>
 </ul>
 <nav class="toc" aria-labelledby="toc"><h2 id="toc">Contents</h2><ol>
@@ -43,6 +43,7 @@
 <li><a href="#stored">Information Stored on the Device</a></li>
 <li><a href="#never">Information We Do Not Ask For</a></li>
 <li><a href="#reminders">Reminders and Notifications</a></li>
+<li><a href="#statistics">Usage Statistics (Optional)</a></li>
 <li><a href="#permissions">App Permissions</a></li>
 <li><a href="#backup">Android Backup</a></li>
 <li><a href="#deletion">Retention and Deletion</a></li>
@@ -62,9 +63,9 @@
 <p>Billbye helps you keep track of your digital subscriptions and installments: it reminds you before a renewal and shows your monthly payments and when your installments end. You type in all of the information yourself.</p>
 <ul>
 <li>There is no account and no sign-in.</li>
-<li>The app has no internet permission; every feature works offline.</li>
+<li>What you type into the app is not sent over the internet; every feature works offline.</li>
 <li>SEU Studios has no server that stores user information.</li>
-<li>There is no advertising, analytics or crash reporting software (SDK).</li>
+<li>There is no advertising or crash reporting software. The only outside service is Google Analytics for Firebase, which runs only with your consent (see <a href="#statistics">Usage Statistics</a>).</li>
 </ul>
 <p class="note">Billbye does not give financial advice. Reminders are for information only; your bank statement is what counts.</p>
 </div></section>
@@ -85,7 +86,7 @@
 <ul>
 <li>Bank account, bank password, card number, the last four digits of a card, or IBAN</li>
 <li>Text messages, email, call logs or contacts</li>
-<li>Location, camera, microphone or photos</li>
+<li>The location permission, camera, microphone or photos</li>
 <li>Email address, phone number or advertising ID</li>
 </ul>
 <p>If you type a number that looks like a card number into a note, the app tells you it is not needed. That check, too, happens on the device.</p>
@@ -94,51 +95,76 @@
 <p>Reminders are worked out, set up and shown on your phone; no server is used and no data is sent. A notification may show the name and amount of an item. We do not send advertising or promotional notifications.</p>
 <p>The app also works without the notification permission. You can manage notifications, including whether they appear on the lock screen, in your phone's settings.</p>
 </div></section>
-<section id="permissions"><h2><i>6</i>App Permissions</h2><div class="body">
+<section id="statistics"><h2><i>6</i>Usage Statistics (Optional)</h2><div class="body">
+<p>We use Google Analytics for Firebase to understand which parts of Billbye are used and to improve the app. <strong>This is off by default</strong> and is turned on only if you choose "Yes, share". You are asked at the end of the first setup (or once on the Today screen if you installed the app earlier), and you can change your choice at any time with <strong>Settings &gt; Privacy &gt; Usage statistics</strong>. Saying no limits nothing.</p>
+<h3>What is sent if you allow it</h3>
+<ul>
+<li>Which screen was opened (Today, Items, Settings, Decision, the forms, Notification health, Your data and permissions)</li>
+<li>When an item is added: subscription or installment, and whether it was picked from the list of services</li>
+<li>Your answer on the decision card: keep, cancel or later</li>
+<li>When you tap a reminder, the kind of reminder</li>
+<li>Your answer to the notification permission, and that the first setup was finished</li>
+<li>When you change the home currency, the new currency's code (for example EUR)</li>
+</ul>
+<h3>What Google Analytics adds by itself</h3>
+<p>A random app identifier for this phone, the app version, device model, Android version, language, session information and an approximate location (country, city) worked out from your IP address. According to Google, the IP address itself is not stored.</p>
+<h3>What is never sent</h3>
+<p>Amounts, service and item names, notes, card labels, exchange rates, the advertising identifier and the Android identifier. Ad storage, user data for ads and ad personalization are turned off; the data is not used for advertising, profiling or sale.</p>
+<h3>Who processes it, where and for how long</h3>
+<p>The data is processed for us by Google in the Google Analytics for Firebase service and may be stored on servers outside Türkiye. Event data at user level is kept for at most 2 months; aggregate counts not linked to a person (such as daily screen views) may be kept longer. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for how Google handles this data.</p>
+<h3>Legal basis and withdrawal</h3>
+<p>The legal basis is the explicit consent you give in the app. When you turn it off, sending stops at once and the random identifier is deleted from your phone. Uninstalling the app also stops sending.</p>
+</div></section>
+<section id="permissions"><h2><i>7</i>App Permissions</h2><div class="body">
 <p>The complete list of permissions in the release version:</p>
 <ul>
 <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>): To show reminders. On Android 13 and later you are asked first.</li>
 <li><strong>Run at startup</strong> (<code>RECEIVE_BOOT_COMPLETED</code>): To set up reminders again after the phone restarts.</li>
 <li><strong>Vibration</strong> (<code>VIBRATE</code>): So that notifications can vibrate.</li>
+<li><strong>Internet</strong> (<code>INTERNET</code>): Only to send usage statistics, if you allowed them.</li>
+<li><strong>Connection state</strong> (<code>ACCESS_NETWORK_STATE</code>): To send statistics when there is a connection.</li>
+<li><strong>Stay awake briefly</strong> (<code>WAKE_LOCK</code>): So that sending statistics isn't cut off.</li>
 <li><strong>In-app protection</strong> (<code>com.seustudios.billbye.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>): Added by Android's AndroidX library; keeps other apps from interfering with Billbye's internal messages. It gives access to none of your information.</li>
 </ul>
-<p class="note"><strong>The internet permission is not on this list.</strong> Android does not let an app without it connect to the internet.</p>
+<p class="note"><strong>The internet permission is only for usage statistics.</strong> If you did not allow them, the app sends nothing. The advertising identifier (<code>AD_ID</code>) and ad measurement permissions that Google adds have been removed from the app. <strong>Settings &gt; Your data and permissions</strong> in the app shows this list as your phone grants it.</p>
 </div></section>
-<section id="backup"><h2><i>7</i>Android Backup</h2><div class="body">
+<section id="backup"><h2><i>8</i>Android Backup</h2><div class="body">
 <p>Billbye supports Android's automatic backup. If Google backup or device-to-device transfer is turned on, your Billbye records may be included in the Android system backup and restored when you move to a new phone.</p>
 <p>This backup is made by Android, not by the app, and is managed by Google through your Google account and device settings. SEU Studios cannot access these backups. You can turn backup off or manage it in your device's Android backup settings.</p>
 </div></section>
-<section id="deletion"><h2><i>8</i>Retention and Deletion</h2><div class="body">
-<p>Your records stay on your phone until you delete them or uninstall the app. SEU Studios holds no account or record that would need to be deleted.</p>
+<section id="deletion"><h2><i>9</i>Retention and Deletion</h2><div class="body">
+<p>Your records stay on your phone until you delete them or uninstall the app. The records you type into the app never reach us; SEU Studios holds no account that would need to be deleted.</p>
 <ul>
 <li><strong>Deleting one item:</strong> The <strong>Delete</strong> button on an item's page deletes it from your phone. For 5 seconds afterwards you can bring it back with <strong>Undo</strong>.</li>
 <li><strong>Deleting everything:</strong> On your phone, go to <strong>Settings &gt; Apps &gt; Billbye &gt; Storage &gt; Clear data</strong>.</li>
 <li><strong>Uninstalling the app</strong> also removes all Billbye data from the device.</li>
 <li>Android backups made earlier are managed separately, in the backup settings of your Google account.</li>
+<li><strong>Usage statistics:</strong> When you turn them off in Settings, sending stops and the random identifier is deleted from your phone. What was sent before is kept in Google Analytics for at most 2 months and then deleted.</li>
 </ul>
 </div></section>
-<section id="security"><h2><i>9</i>Data Security</h2><div class="body">
+<section id="security"><h2><i>10</i>Data Security</h2><div class="body">
 <ul>
 <li>Records are kept apart from other apps by Android's app sandbox.</li>
-<li>Without the internet permission, the app cannot send your records over the internet.</li>
+<li>The app does not send your records over the internet. Usage statistics, if you allowed them, are sent over an encrypted connection (HTTPS).</li>
 <li>Records are not additionally encrypted inside the app; your device's storage encryption applies to them as well.</li>
 </ul>
 <p>We recommend using a screen lock and installing system updates. No software or storage method can guarantee absolute security.</p>
 </div></section>
-<section id="rights"><h2><i>10</i>Your Rights</h2><div class="body">
+<section id="rights"><h2><i>11</i>Your Rights</h2><div class="body">
 <p>Because your records are on your phone, you control viewing, correcting and deleting them. SEU Studios cannot access them, so we hold no app records that we could send to you or delete for you.</p>
+<p>Usage statistics are linked to a random identifier, not to your name, and since we do not know that identifier we may not be able to find which data is yours. You can withdraw your consent in Settings at any time; this stops sending and deletes the identifier from your phone.</p>
 <p>For questions about your rights under the GDPR, Türkiye's Personal Data Protection Law No. 6698 (KVKK) and similar laws, you can write to us. If you email us, we use your address and message only to answer your request.</p>
 </div></section>
-<section id="children"><h2><i>11</i>Children's Privacy</h2><div class="body">
+<section id="children"><h2><i>12</i>Children's Privacy</h2><div class="body">
 <p>Billbye is meant for adults; it is not designed for children and does not knowingly collect personal data from them. If you think a child has sent us personal information, please write to <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>.</p>
 </div></section>
-<section id="hosting"><h2><i>12</i>Hosting of This Page</h2><div class="body">
+<section id="hosting"><h2><i>13</i>Hosting of This Page</h2><div class="body">
 <p>This page is hosted on GitHub Pages. GitHub may process technical data about visits (such as the IP address) under its own privacy policy. This page uses no cookies, analytics, advertising or JavaScript; its fonts, too, are loaded from this site.</p>
 </div></section>
-<section id="updates"><h2><i>13</i>Policy Updates</h2><div class="body">
+<section id="updates"><h2><i>14</i>Policy Updates</h2><div class="body">
 <p>We may update this policy when the app's features, permissions or handling of data change. The current version is always published on this page, and the "Last updated" date at the top is changed.</p>
 </div></section>
-<section id="contact"><h2><i>14</i>Contact</h2><div class="body">
+<section id="contact"><h2><i>15</i>Contact</h2><div class="body">
 <p>For questions and requests about privacy or this policy:</p>
 <p class="note">SEU Studios<br><a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a></p>
 </div></section>
