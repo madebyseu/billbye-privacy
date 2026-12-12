@@ -81,3 +81,10 @@ footer{margin-top:32px;padding:24px 0 48px;border-top:3px dotted var(--rule);col
 }
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media print{body{background:none}.top,.toc,.stub{display:none}.ticket{display:block}section{break-inside:avoid}}
+/* Breadcrumb */
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0 0 16px;font-size:.875rem;color:var(--soft)}
+.crumbs a{color:var(--soft);font-weight:500;padding-block:12px;margin-block:-12px}
+.crumbs a:hover{color:var(--ink)}
+.crumbs [aria-current]{color:var(--ink);font-weight:600}
+/* Footer links: 44px tap target, line height unchanged */
+footer a{display:inline-block;padding-block:12px;margin-block:-12px}
