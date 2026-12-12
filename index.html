@@ -45,7 +45,7 @@
 <li><a href="#bildirim">Hatırlatmalar ve Bildirimler</a></li>
 <li><a href="#istatistik">Kullanım İstatistikleri (İsteğe Bağlı)</a></li>
 <li><a href="#izinler">Uygulama İzinleri</a></li>
-<li><a href="#yedek">Android Yedeklemesi</a></li>
+<li><a href="#yedek">Yedekleme</a></li>
 <li><a href="#silme">Saklama Süresi ve Veri Silme</a></li>
 <li><a href="#guvenlik">Veri Güvenliği</a></li>
 <li><a href="#haklar">Haklarınız</a></li>
@@ -99,12 +99,13 @@
 <p>Billbye'ın hangi bölümlerinin kullanıldığını anlamak ve uygulamayı geliştirmek için Google Analytics for Firebase kullanırız. <strong>Bu özellik varsayılan olarak kapalıdır</strong> ve yalnızca siz "Evet, paylaşayım" derseniz açılır. Soru ilk kurulumun sonunda (daha önce kurduysanız Bugün ekranında bir kez) sorulur; kararınızı istediğiniz zaman <strong>Ayarlar &gt; Gizlilik &gt; Kullanım istatistikleri</strong> anahtarıyla değiştirebilirsiniz. Hayır demek hiçbir özelliği kısıtlamaz.</p>
 <h3>İzin verirseniz gönderilenler</h3>
 <ul>
-<li>Hangi ekranın açıldığı (Bugün, Kalemler, Ayarlar, Karar Kartı, formlar, Bildirim Sağlığı, Verilerin ve izinler)</li>
+<li>Hangi ekranın açıldığı (Bugün, Kalemler, Kasa, Ayarlar, Karar Kartı, formlar, Bildirim Sağlığı, Verilerin ve izinler)</li>
 <li>Bir kalem eklendiğinde: abonelik mi taksit mi ve servis listesinden mi seçildiği</li>
 <li>Karar Kartı'ndaki cevap: devam, kapatma veya sonra</li>
 <li>Bir hatırlatmaya dokunulduğunda hatırlatmanın türü</li>
 <li>Bildirim iznine verilen cevap ve ilk kurulumun tamamlanması</li>
 <li>Ana para birimi değiştiğinde yeni para biriminin kodu (ör. EUR)</li>
+<li>Bir yedek kaydedildiğinde veya geri yüklendiğinde yalnızca bunun olduğu ve birleştirme mi üzerine yazma mı olduğu; yedek dosyasının içeriği gönderilmez</li>
 </ul>
 <h3>Google Analytics'in kendiliğinden ekledikleri</h3>
 <p>Bu telefon için rastgele bir uygulama kimliği, uygulama sürümü, cihaz modeli, Android sürümü, dil, oturum bilgileri ve IP adresinizden çıkarılan yaklaşık konum (ülke, şehir). Google'a göre IP adresinin kendisi saklanmaz.</p>
@@ -128,7 +129,11 @@
 </ul>
 <p class="note"><strong>İnternet izni yalnızca kullanım istatistikleri içindir.</strong> İzin vermediyseniz uygulama hiçbir şey göndermez. Google'ın eklediği reklam kimliği (<code>AD_ID</code>) ve reklam ölçümü izinleri uygulamadan çıkarılmıştır. Uygulamadaki <strong>Ayarlar &gt; Verilerin ve izinler</strong> ekranı bu listeyi telefonunuzun verdiği hâliyle gösterir.</p>
 </div></section>
-<section id="yedek"><h2><i>8</i>Android Yedeklemesi</h2><div class="body">
+<section id="yedek"><h2><i>8</i>Yedekleme</h2><div class="body">
+<h3>Yedek dosyası</h3>
+<p><strong>Ayarlar &gt; Yedek</strong> ekranından kayıtlarınızın tamamını tek bir dosyaya kaydedebilirsiniz. Dosyanın nereye kaydedileceğini (telefonunuz, Google Drive veya başka bir yer) telefonunuzun kendi "Farklı kaydet" penceresinde siz seçersiniz; Billbye bunun için depolama izni istemez ve dosyayı hiçbir yere kendisi göndermez. <strong>Dosya şifreli değildir:</strong> tutarlar, servis adları ve notlar içinde okunabilir hâldedir; bu yüzden onu yalnızca güvendiğiniz yerlerde saklayın. Bir yedeği geri yüklemek için dosyayı aynı ekrandan siz seçersiniz; uygulama yalnızca seçtiğiniz dosyayı okur.</p>
+<p>İsterseniz Billbye ayda bir "yedek al" hatırlatması gösterebilir. Bu hatırlatma telefonunuzda kurulur; hiçbir yere bilgi göndermez.</p>
+<h3>Android yedeklemesi</h3>
 <p>Billbye, Android'in otomatik yedekleme özelliğini destekler. Cihazınızda Google yedeklemesi veya cihazdan cihaza aktarım açıksa Billbye kayıtlarınız Android sistem yedeğine eklenebilir; yeni bir telefona geçtiğinizde geri yüklenebilir.</p>
 <p>Bu yedeği uygulama değil, Android alır; yedek Google hesabınız ve cihaz ayarlarınız üzerinden Google tarafından yönetilir. SEU Studios bu yedeklere erişemez. Yedeklemeyi cihazınızın Android yedekleme ayarlarından kapatabilir veya yönetebilirsiniz.</p>
 </div></section>
@@ -138,7 +143,7 @@
 <li><strong>Bir kalemi silmek:</strong> Kalemin sayfasındaki <strong>Sil</strong> düğmesi onu telefonunuzdan siler. Hemen ardından 5 saniye boyunca <strong>Geri al</strong> ile geri getirebilirsiniz.</li>
 <li><strong>Her şeyi silmek:</strong> Telefonunuzda <strong>Ayarlar &gt; Uygulamalar &gt; Billbye &gt; Depolama &gt; Verileri temizle</strong> yolunu izleyin.</li>
 <li><strong>Uygulamayı kaldırmak</strong> da cihazdaki tüm Billbye verilerini kaldırır.</li>
-<li>Daha önce oluşturulmuş Android yedekleri, Google hesabınızın yedekleme ayarlarından ayrıca yönetilir.</li>
+<li>Daha önce oluşturulmuş Android yedekleri, Google hesabınızın yedekleme ayarlarından ayrıca yönetilir. Kaydettiğiniz yedek dosyalarını, onları koyduğunuz yerden siz silersiniz.</li>
 <li><strong>Kullanım istatistikleri:</strong> Ayarlar'dan kapattığınızda gönderim durur ve rastgele kimlik telefonunuzdan silinir. Önceden gönderilenler Google Analytics'te en çok 2 ay saklanır, sonra silinir.</li>
 </ul>
 </div></section>
