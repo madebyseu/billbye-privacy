@@ -31,7 +31,7 @@
 <p class="tag">Android app</p>
 <h1>Privacy Policy</h1>
 <p class="lead">This policy explains what Billbye stores on your device, which permissions it uses and why, and how you can delete your data. The short answer: what you type into the app stays on your phone and is not sent to us. Usage statistics go to Google Analytics only if you allow it, and without amounts or names. If you buy Billbye Pro, Google Play takes the payment; Billbye never sees your payment details.</p>
-<ul class="meta"><li><b>Last updated:</b> <time datetime="2026-12-13">December 13, 2026</time></li><li><b>App package:</b> com.seustudios.billbye</li></ul>
+<ul class="meta"><li><b>Last updated:</b> <time datetime="2026-12-16">December 16, 2026</time></li><li><b>App package:</b> com.seustudios.billbye</li></ul>
 </div>
 <div class="stub" aria-hidden="true"><svg class="seal" viewBox="0 0 160 160"><g fill="none" stroke="currentColor"><circle cx="80" cy="80" r="74" stroke-width="5"/><circle cx="80" cy="80" r="64" stroke-width="1.6"/><path d="M46 50H114M46 111H114" stroke-width="1.6"/></g><text x="80" y="79">Stays on</text><text x="80" y="103">device</text></svg></div>
 </div>
@@ -72,9 +72,11 @@
 <li>There is no account and no sign-in.</li>
 <li>What you type into the app is not sent over the internet; every feature works offline.</li>
 <li>SEU Studios has no server that stores user information.</li>
-<li>There is no advertising or crash reporting software. There are two outside services: Google Analytics for Firebase, which runs only with your permission (see <a href="#statistics">Usage Statistics</a>), and Google Play's billing system for buying Billbye Pro (see <a href="#pro">Billbye Pro and Purchases</a>).</li>
+<li>There is no advertising or crash reporting software. There are three outside services, all from Google: Google Analytics for Firebase, which runs only with your permission (see <a href="#statistics">Usage Statistics</a>), Google Play's billing system for buying Billbye Pro (see <a href="#pro">Billbye Pro and Purchases</a>), and Google Play's update service, which is asked whether there is a new version (below).</li>
 </ul>
 <p class="note">Billbye does not give financial advice. Reminders are for information only; your bank statement is what counts.</p>
+<h3>Checking for a new version</h3>
+<p>When Billbye opens or comes to the front, it asks Google Play whether there is a new version; if there is, it asks you to update before you continue. Without an internet connection, or when Google Play offers no new version, the app opens as usual. It uses Google's In-App Updates library for this. According to Google, device information, the app's version and the list of its installed modules are sent to Google over an encrypted connection, are not shared with third parties and are deleted after a set period. What you enter in the app is not sent, and nothing reaches SEU Studios.</p>
 <h3>Sharing</h3>
 <p>If you choose to share the "Closed" card of a subscription you cancelled, Billbye hands the card's picture and a short text (the subscription's name, the day it closed and, unless you hide it, its yearly amount) to your phone's own share menu. You choose where it goes; Billbye sends it nowhere itself. A copy of the last picture you shared stays in the app's temporary folder on your phone; <strong>Settings &gt; Delete everything</strong> deletes it too.</p>
 <p>If you tap Message the others on a shared plan, Billbye hands a short text with the plan's name, payment day, amount, number of people and each share to your phone's share menu (without amounts if Hide amounts is on). You choose where it goes; Billbye itself sends it nowhere.</p>
@@ -149,7 +151,7 @@
 <li><strong>Purchases on Google Play</strong> (<code>com.android.vending.BILLING</code>): So you can buy Billbye Pro on Google Play's payment screen.</li>
 <li><strong>In-app protection</strong> (<code>com.seustudios.billbye.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>): Added by Android's AndroidX library; keeps other apps from interfering with Billbye's internal messages. It gives access to none of your information.</li>
 </ul>
-<p class="note"><strong>The internet permission is for usage statistics and for buying Billbye Pro.</strong> What you enter in the app is never sent. The advertising identifier (<code>AD_ID</code>) and ad measurement permissions that Google adds have been removed from the app. <strong>Settings &gt; Your data and permissions</strong> in the app shows this list as your phone grants it.</p>
+<p class="note"><strong>The internet permission is for usage statistics and for buying Billbye Pro.</strong> The check for a new version is made by the Google Play app on your phone. What you enter in the app is never sent. The advertising identifier (<code>AD_ID</code>) and ad measurement permissions that Google adds have been removed from the app. <strong>Settings &gt; Your data and permissions</strong> in the app shows this list as your phone grants it.</p>
 </div></section>
 <section id="backup"><h2><i>9</i>Backup</h2><div class="body">
 <h3>Backup file</h3>
@@ -174,7 +176,7 @@
 <section id="security"><h2><i>11</i>Data Security</h2><div class="body">
 <ul>
 <li>Records are kept apart from other apps by Android's app sandbox.</li>
-<li>The app does not send your records over the internet. Usage statistics, if you allowed them, are sent over an encrypted connection (HTTPS); buying Pro goes through Google Play's own connection.</li>
+<li>The app does not send your records over the internet. Usage statistics, if you allowed them, are sent over an encrypted connection (HTTPS); buying Pro and checking for a new version go through Google Play's own connection.</li>
 <li>Records are not additionally encrypted inside the app; your device's storage encryption applies to them as well.</li>
 </ul>
 <p>We recommend using a screen lock and installing system updates. No software or storage method can guarantee absolute security.</p>

@@ -31,7 +31,7 @@
 <p class="tag">Android uygulaması</p>
 <h1>Gizlilik Politikası</h1>
 <p class="lead">Bu politika, Billbye'ın hangi bilgileri cihazınızda sakladığını, hangi izinleri neden kullandığını ve verilerinizi nasıl silebileceğinizi açıklar. Kısa cevap: Uygulamaya yazdıklarınız telefonunuzda kalır ve bize gönderilmez. Kullanım istatistikleri yalnızca siz izin verirseniz, tutar ve ad olmadan Google Analytics'e gider. Billbye Pro'yu satın almak isterseniz ödemeyi Google Play alır; Billbye ödeme bilginizi görmez.</p>
-<ul class="meta"><li><b>Son güncelleme:</b> <time datetime="2026-12-13">13 Aralık 2026</time></li><li><b>Uygulama paketi:</b> com.seustudios.billbye</li></ul>
+<ul class="meta"><li><b>Son güncelleme:</b> <time datetime="2026-12-16">16 Aralık 2026</time></li><li><b>Uygulama paketi:</b> com.seustudios.billbye</li></ul>
 </div>
 <div class="stub" aria-hidden="true"><svg class="seal" viewBox="0 0 160 160"><g fill="none" stroke="currentColor"><circle cx="80" cy="80" r="74" stroke-width="5"/><circle cx="80" cy="80" r="64" stroke-width="1.6"/><path d="M46 50H114M46 111H114" stroke-width="1.6"/></g><text x="80" y="79">Cihazda</text><text x="80" y="103">kalır</text></svg></div>
 </div>
@@ -72,9 +72,11 @@
 <li>Hesap oluşturma veya oturum açma yoktur.</li>
 <li>Uygulamaya yazdıklarınız internete gönderilmez; bütün özellikler çevrimdışı çalışır.</li>
 <li>SEU Studios'un kullanıcı bilgisi saklayan bir sunucusu yoktur.</li>
-<li>Reklam ve çökme raporlama yazılımı yoktur. Dış hizmet iki tanedir: yalnızca izninizle çalışan Google Analytics for Firebase (bkz. <a href="#istatistik">Kullanım İstatistikleri</a>) ve Billbye Pro'yu satın almak için Google Play'in ödeme sistemi (bkz. <a href="#pro">Billbye Pro ve Satın Alma</a>).</li>
+<li>Reklam ve çökme raporlama yazılımı yoktur. Dış hizmetlerin hepsi Google'ındır ve üç tanedir: yalnızca izninizle çalışan Google Analytics for Firebase (bkz. <a href="#istatistik">Kullanım İstatistikleri</a>), Billbye Pro'yu satın almak için Google Play'in ödeme sistemi (bkz. <a href="#pro">Billbye Pro ve Satın Alma</a>) ve yeni sürüm olup olmadığını soran Google Play güncelleme hizmeti (aşağıda).</li>
 </ul>
 <p class="note">Billbye finansal tavsiye vermez. Hatırlatmalar bilgi amaçlıdır; esas olan banka ekstrenizdir.</p>
+<h3>Yeni sürüm kontrolü</h3>
+<p>Billbye açıldığında ve öne geldiğinde Google Play'e yeni bir sürümü olup olmadığını sorar; varsa devam etmek için güncellemenizi ister. İnternet yoksa ya da Google Play yeni sürüm sunmuyorsa uygulama olağan şekilde açılır. Bunun için Google'ın In-App Updates kitaplığını kullanır. Google'ın açıkladığına göre bu sırada cihaz bilgisi, uygulamanın sürümü ve kurulu modüllerinin listesi Google'a şifreli olarak gider, üçüncü taraflarla paylaşılmaz ve belirli bir süre sonra silinir. Uygulamaya yazdıklarınız gönderilmez; SEU Studios'a hiçbir bilgi ulaşmaz.</p>
 <h3>Paylaşma</h3>
 <p>Kapattığınız bir aboneliğin "Kapandı" kartını paylaşmak isterseniz, Billbye kartın görselini ve kısa yazısını (aboneliğin adı, kapanış tarihi ve siz gizlemediyseniz yıllık tutarı) telefonunuzun kendi paylaş menüsüne verir. Nereye gideceğini siz seçersiniz; Billbye bunu kendisi hiçbir yere göndermez. Son paylaştığınız görselin bir kopyası uygulamanın telefondaki geçici klasöründe kalır; <strong>Ayarlar &gt; Her şeyi sil</strong> onu da siler.</p>
 <p>Ortak bir planda Paylaşanlara mesaj'a dokunursanız, Billbye planın adını, ödeme gününü, tutarını, kişi sayısını ve kişi başı payı içeren kısa bir yazıyı telefonunuzun paylaş menüsüne verir (Tutarları gizle açıksa tutarlar yazılmaz). Nereye gideceğini siz seçersiniz; Billbye bunu kendisi hiçbir yere göndermez.</p>
@@ -149,7 +151,7 @@
 <li><strong>Google Play'de satın alma</strong> (<code>com.android.vending.BILLING</code>): Billbye Pro'yu Google Play'in ödeme ekranıyla alabilmeniz için.</li>
 <li><strong>Uygulama içi koruma</strong> (<code>com.seustudios.billbye.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>): Android'in AndroidX kitaplığı ekler; başka uygulamaların Billbye'ın iç iletilerine karışmasını önler. Hiçbir bilginize erişim vermez.</li>
 </ul>
-<p class="note"><strong>İnternet izni kullanım istatistikleri ve Billbye Pro satın alımı içindir.</strong> Uygulamaya yazdıklarınız hiçbir zaman gönderilmez. Google'ın eklediği reklam kimliği (<code>AD_ID</code>) ve reklam ölçümü izinleri uygulamadan çıkarılmıştır. Uygulamadaki <strong>Ayarlar &gt; Verilerin ve izinler</strong> ekranı bu listeyi telefonunuzun verdiği hâliyle gösterir.</p>
+<p class="note"><strong>İnternet izni kullanım istatistikleri ve Billbye Pro satın alımı içindir.</strong> Yeni sürüm kontrolünü telefonunuzdaki Google Play uygulaması yapar. Uygulamaya yazdıklarınız hiçbir zaman gönderilmez. Google'ın eklediği reklam kimliği (<code>AD_ID</code>) ve reklam ölçümü izinleri uygulamadan çıkarılmıştır. Uygulamadaki <strong>Ayarlar &gt; Verilerin ve izinler</strong> ekranı bu listeyi telefonunuzun verdiği hâliyle gösterir.</p>
 </div></section>
 <section id="yedek"><h2><i>9</i>Yedekleme</h2><div class="body">
 <h3>Yedek dosyası</h3>
@@ -174,7 +176,7 @@
 <section id="guvenlik"><h2><i>11</i>Veri Güvenliği</h2><div class="body">
 <ul>
 <li>Kayıtlar, Android'in uygulama alanı yalıtımıyla diğer uygulamalardan ayrılır.</li>
-<li>Uygulama kayıtlarınızı internete göndermez. Kullanım istatistikleri, izin verdiyseniz, şifreli bağlantıyla (HTTPS) gönderilir; Pro satın alımı Google Play'in kendi bağlantısıyla yapılır.</li>
+<li>Uygulama kayıtlarınızı internete göndermez. Kullanım istatistikleri, izin verdiyseniz, şifreli bağlantıyla (HTTPS) gönderilir; Pro satın alımı ve yeni sürüm kontrolü Google Play'in kendi bağlantısıyla yapılır.</li>
 <li>Kayıtlar uygulama içinde ayrıca şifrelenmez; cihazınızın depolama şifrelemesi bu kayıtlar için de geçerlidir.</li>
 </ul>
 <p>Ekran kilidi kullanmanızı ve sistem güncellemelerini yüklemenizi öneririz. Hiçbir yazılım veya saklama yöntemi mutlak güvenlik garantisi veremez.</p>
